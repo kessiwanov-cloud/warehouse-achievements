@@ -8,7 +8,7 @@
     "description": "Teilnahme am Weihnachtsevent Neon Christmas 2026.",
     "start": "2026-11-29",
     "end": "2027-02-28",
-    "image": "https://kessiwanov-cloud.github.io/warehouse-achievements/images/achievements/neon-christmas-2026.png?v=2",,
+    "image": "images/achievements/neon-christmas-2026.png",
     "secret": false,
     "characterBased": false
   }
