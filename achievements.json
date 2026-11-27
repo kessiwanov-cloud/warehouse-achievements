@@ -11,5 +11,17 @@
     "image": "images/achievements/neon-christmas-2026.png",
     "secret": false,
     "characterBased": false
+  },
+  {
+    "id": "verlorene-erinnerungen",
+    "name": "Verlorene Erinnerungen",
+    "category": "Rollenspiel",
+    "rarity": "Selten",
+    "description": "Wer bin ich? Woher komme ich? Was habe ich zurückgelassen? Ohne die Erinnerungen an die eigene Vergangenheit beginnt eine Reise voller Ungewissheit, verborgener Wahrheiten und neuer Möglichkeiten. Diese Auszeichnung würdigt das Rollenspiel eines Charakters, der sich trotz seines Gedächtnisverlustes seinen Weg durch die Welt bahnt und seine Identität neu entdeckt.",
+    "start": null,
+    "end": null,
+    "image": "images/achievements/verlorene-erinnerungen.png",
+    "secret": false,
+    "characterBased": true
   }
 ]
