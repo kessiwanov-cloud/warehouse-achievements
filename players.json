@@ -1,27 +1,33 @@
+
 [
   {
     "id": "player-1",
-    "name": "Spieler 1",
+    "name": "Nellie",
     "image": ""
   },
   {
     "id": "player-2",
-    "name": "Spieler 2",
+    "name": "Levia",
     "image": ""
   },
   {
     "id": "player-3",
-    "name": "Spieler 3",
+    "name": "Delta",
     "image": ""
   },
   {
     "id": "player-4",
-    "name": "Spieler 4",
+    "name": "Kitty",
     "image": ""
   },
   {
     "id": "player-5",
-    "name": "Spieler 5",
+    "name": "Shelly",
+    "image": ""
+  },
+  {
+    "id": "player-6",
+    "name": "Cath",
     "image": ""
   }
 ]
