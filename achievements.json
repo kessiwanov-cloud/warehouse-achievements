@@ -1,1 +1,15 @@
-[{"id":"neon-christmas-2026","name":"Neon Christmas 2026","category":"Saisonale Events","rarity":"Limitiert","description":"Teilnahme am Weihnachtsevent Neon Christmas 2026.","start":"2026-11-29","end":"2027-02-28","image":"images/achievements/neon-christmas-2026.svg","secret":false,"characterBased":false}]
+
+[
+  {
+    "id": "neon-christmas-2026",
+    "name": "Neon Christmas 2026",
+    "category": "Saisonale Events",
+    "rarity": "Limitiert",
+    "description": "Teilnahme am Weihnachtsevent Neon Christmas 2026.",
+    "start": "2026-11-29",
+    "end": "2027-02-28",
+    "image": "images/achievements/neon-christmas-2026.png",
+    "secret": false,
+    "characterBased": false
+  }
+]
